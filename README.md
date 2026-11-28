@@ -147,6 +147,12 @@
 ## 📊 GitHub 动态
 
 <p align="center">
+  <a href="https://github.com/AttentionCoo/AttentionCoo/actions/workflows/update-readme-widgets.yml" title="打开 GitHub Actions 页面，点击 Run workflow 手动刷新数据卡片">
+    <img src="https://img.shields.io/badge/%E5%88%B7%E6%96%B0%E7%BB%9F%E8%AE%A1-Run%20workflow-01CDFE?style=flat-square&logo=github&logoColor=white" alt="手动刷新 GitHub 统计与奖杯卡片" />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/AttentionCoo">
     <img width="56%" src="generated/github-stats.svg" alt="AttentionCoo 的 GitHub 活动统计" />
   </a>
@@ -155,7 +161,7 @@
   </a>
 </p>
 
-统计与奖杯卡片由 [GitHub Actions](.github/workflows/update-readme-widgets.yml) 每 12 小时定时更新。
+统计与奖杯卡片由 [GitHub Actions](.github/workflows/update-readme-widgets.yml) 每 12 小时定时更新；点击上方“刷新统计”按钮进入 Actions 页面，再点击 Run workflow 即可手动刷新（需仓库写权限）。
 
 <details>
 <summary>🏆 展开 GitHub 奖杯</summary>
